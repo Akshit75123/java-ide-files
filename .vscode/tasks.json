@@ -1,0 +1,36 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compile and Run Java",
+            "type": "shell",
+            "command": "javac",
+            "args": [
+                "${file}"
+            ],
+            "problemMatcher": ["$javac"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "never",
+                "panel": "shared",
+                "showReuseMessage": false
+            },
+            "dependsOn": [
+                {
+                    "label": "Run Java",
+                    "type": "shell",
+                    "command": "java",
+                    "args": [
+                        "${fileBasenameNoExtension}"
+                    ],
+                    "presentation": {
+                        "reveal": "never"
+                    }
+                }
+            ]
+        }
+    ]
+}
